@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HelloAndroid</string>
+    <string name="hello">Hello Android!</string>
+    <string name="subtitle">实验1 · Android 开发基础\n第一个 Android 工程</string>
+    <string name="start">开始实验</string>
+    <string name="toast_message">实验1 运行成功！</string>
+</resources>

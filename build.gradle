@@ -1,0 +1,4 @@
+// Top-level build file，配置所有模块的公共项
+plugins {
+    id 'com.android.application' version '8.7.0' apply false
+}
